@@ -55,6 +55,8 @@ metadata:
   readme: README.md
   keywords: [weather, rainfall, ndvi, big-life, amboseli]
   thumbnail: resources/thumbnail.png
+  preview_images:
+    - resources/preview-overview.png
 requirements:
   - name: ecoscope-platform
     version: ">=2.25.1,<3.0.0"
